@@ -817,6 +817,13 @@ step_restart2:
       // with current code
    NOP
    NOP
+		// I was seeing "file does not exist" errors without this
+   NOP
+   NOP
+   NOP
+   NOP
+   NOP
+
 
       // Get new head and select
    CALL     get_select_head
