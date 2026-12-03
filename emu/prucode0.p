@@ -817,13 +817,16 @@ step_restart2:
       // with current code
    NOP
    NOP
-		// I was seeing "file does not exist" errors without this
+		// I was seeing "file does not exist" errors without this extra 25ns below
    NOP
    NOP
    NOP
    NOP
    NOP
-
+   		// occasional scsi sense errors without this extra 10ns below
+   NOP
+   NOP
+		// 45ns DELAY
 
       // Get new head and select
    CALL     get_select_head
